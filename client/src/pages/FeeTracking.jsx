@@ -331,7 +331,8 @@ export default function FeeTracking() {
             `Dear *${editingInst.studentId?.name || "Student"}*,\n`,
             paidMessage,
             "Your payment receipt is available on the NEEP website. Please visit *www.neep.in*, log in to your account and download the receipt.\n",
-            "*NEEP – New Era Education Point*",
+            "*NEEP – New Era Education Point\n\n*",
+            "_*NOTE: Fees once submitted are non-refundable and non-adjustable*_",
           ].filter((line) => line !== null).join("\n");
           const whatsappUrl = `https://wa.me/${whatsappPhone}?text=${encodeURIComponent(message)}`;
           if (whatsappWindow) whatsappWindow.location.href = whatsappUrl;
